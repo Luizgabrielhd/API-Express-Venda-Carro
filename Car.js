@@ -10,7 +10,7 @@ const CarSchema = new mongoose.Schema(
         Available: Boolean,
         Plate: String,
     },
-    {collation: "cars"}
+    {collection: "cars"}
 );
 
 export default mongoose.model("car", CarSchema);
